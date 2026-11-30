@@ -49,7 +49,7 @@ Connected selected Diamond Model elements with MITRE ATT&CK tactics and Cyber Ki
 
 ## Supporting Documentation
 
-The original four-page ransomware threat intelligence analysis is available in the `reports/` folder.
+- [View Original Ransomware Threat Intelligence Analysis](reports/)
 
 ## Disclaimer
 

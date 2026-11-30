@@ -53,7 +53,7 @@ The final assessment and recommendation reflect my review and judgment of the id
 
 ## Supporting Documentation
 
-The original assessment document is available in the `reports/` folder.
+- [View Original Assessment – Ethical Audit of a Raw Intelligence Request](reports/ethical-audit-of-a-raw-intelligence-request.pdf)
 
 ## Disclaimer
 

@@ -97,4 +97,7 @@ These activities were completed as part of a cybersecurity training program. The
 
 ## Supporting Documentation
 
-The original Intelligence Scope Document and Python Feed Harvesting activity reports are preserved in the `reports/` folder.
+The original training reports are preserved in the `reports/` folder.
+
+- [View Original Intelligence Scope Document (ISD)](reports/Intelligence_Scope_Document_ISD-2026-041-001%20(1).pdf)
+- [View Original Python Feed Harvesting Report](reports/Activity%202%20Feed%20Harvesting%20%E2%80%93%20Second%20OSINT%20IoC%20Pull%20from%20Five%20Sources.pdf)

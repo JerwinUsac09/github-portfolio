@@ -75,3 +75,5 @@ The report filename references Arkime, but the available screenshots primarily d
 
 The original six-page activity report is preserved in the `reports/` folder.
 
+- [View Original DVWA Penetration Testing and SIEM Analysis Report](reports/)
+

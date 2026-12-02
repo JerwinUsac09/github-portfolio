@@ -98,4 +98,7 @@ These activities were completed as part of a cybersecurity training program usin
 
 ## Supporting Documentation
 
-The original three-page worksheets for both SIEM log extraction exercises are preserved in the `reports/` folder.
+The original three-page reports are preserved in the `reports/` folder.
+
+- [View Internal Breach IOC Extraction Report](reports/)
+- [View MedLock Ransomware IOC Extraction Report](reports/)

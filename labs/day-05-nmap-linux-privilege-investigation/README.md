@@ -66,7 +66,7 @@ The activity is documented based on the available screenshots and report evidenc
 
 The redacted version of the original five-page lab report is available below.
 
-- [View Day 5 Hands-on Lab Report]([reports/Day-05-Network-Reconnaissance-Redacted.pdf](https://github.com/JerwinUsac09/github-portfolio/blob/main/labs/day-05-nmap-linux-privilege-investigation/Day%205%20Hands%20On%20Activity.pdf))
+- [View Day 5 Hands-on Lab Report](https://github.com/JerwinUsac09/github-portfolio/blob/main/labs/day-05-nmap-linux-privilege-investigation/Day%205%20Hands%20On%20Activity.pdf)
 
 ## Disclaimer
 

@@ -66,3 +66,9 @@ The report shows root-level access but does not provide enough detail to indepen
 ## Disclaimer
 
 This activity was completed as part of a cybersecurity training program in a controlled lab environment. The target system was used for educational investigation and practice.
+
+## Supporting Documentation
+
+The original four-page training report is preserved in the `reports/` folder.
+
+- [View Original Internal Data Capture and SIEM Integration Report](reports/)

@@ -71,7 +71,10 @@ The investigative work and interpretation were performed by me. AI assistance wa
 
 ## Supporting Documentation
 
-The original investigation worksheets for both case studies are preserved in the `reports/` folder.
+The two original domain intelligence and dark web investigation worksheets are preserved in the `reports/` folder.
+
+- [View Original SilentBanker Investigation Report](reports/)
+- [View Original MedLock Investigation Report](reports/)
 
 ## Disclaimer
 

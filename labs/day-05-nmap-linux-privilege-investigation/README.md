@@ -62,6 +62,12 @@ The original report documents a transition from a `student` account to root-leve
 
 The activity is documented based on the available screenshots and report evidence.
 
+## Supporting Documentation
+
+The redacted version of the original five-page lab report is available below.
+
+- [View Redacted Day 5 Hands-on Lab Report](reports/Day-05-Network-Reconnaissance-Redacted.pdf)
+
 ## Disclaimer
 
 This exercise was completed as part of a cybersecurity training program in a controlled lab environment. The target was used for educational investigation and practice.

@@ -88,4 +88,9 @@ This assessment strengthened my understanding of how attackers progress through 
 
 It also reinforced the importance of validating source data, recognizing inconsistencies, and distinguishing observed evidence from analytical assumptions.
 
+## Supporting Evidence
+
+- [SilentBanker – 30-Day Attack Pattern Analysis (PDF)](evidence/SilentBanker-Pattern-Analysis.pdf)
+- [MedLock – 30-Day Attack Pattern Analysis (PDF)](evidence/MedLock-Pattern-Analysis.pdf)
+
 *Educational assessment using simulated cybersecurity scenarios. No live systems were targeted.*

@@ -1,66 +1,64 @@
-# Day 6 – Data Normalization and Processing
+# Day 6: Data Normalization and Processing Techniques
 
-## Overview
+## Project Overview
 
-This activity focused on transforming disparate cybersecurity data into a standardized JSON structure using a simulated MedLock ransomware investigation scenario.
+This project demonstrates the normalization and processing of cybersecurity data from multiple sources using a simulated MedLock ransomware investigation.
 
-The exercise involved processing information from multiple security sources, extracting indicators of compromise (IOCs), standardizing data fields, and reviewing the resulting records through validation checks.
+The objective was to transform inconsistent security records into a standardized format to support threat intelligence analysis, data correlation, and security monitoring.
 
-## Objectives
+A total of 39 records from six different source categories were processed.
 
-- Normalize security data from multiple source categories.
-- Extract indicators from structured and unstructured information.
-- Standardize timestamps, severity levels, and confidence values.
-- Classify indicators according to their types.
-- Organize processed records into a consistent JSON structure.
-- Review normalized data using validation checks.
+## Activities Performed
 
-## Work Performed
+- **Timestamp Normalization:** Converted different timestamp formats into ISO 8601 UTC format.
+- **IOC Extraction:** Identified indicators such as IP addresses, URLs, file hashes, domains, and Bitcoin wallet addresses.
+- **Severity Mapping:** Standardized numerical severity values into HIGH, MEDIUM, LOW, and CRITICAL classifications.
+- **Confidence Normalization:** Converted percentage-based confidence values into integers within the 0–100 range.
+- **Log Processing:** Worked with firewall, EDR, OSINT, incident reports, SIEM alerts, and threat intelligence platform data.
+- **JSON Processing:** Examined how disparate security records can be represented using a consistent JSON structure.
+- **Data Validation:** Reviewed record counts, required fields, timestamp formats, severity values, confidence ranges, and indicator classifications.
 
-The activity documented the processing of 39 source records across six source categories.
+## Data Sources
 
-The normalization work included:
+| Source | Description |
+|---|---|
+| Firewall Logs | Network activity and connection records |
+| EDR Logs | Endpoint events and process activity |
+| OSINT | External threat intelligence indicators |
+| Incident Reports | Unstructured investigation information |
+| SIEM | Security alerts and event records |
+| TIP / MISP | Threat intelligence platform data |
 
-- Timestamp formatting into ISO 8601 representation.
-- IP address extraction and port removal.
-- Severity mapping into standardized levels.
-- Confidence value normalization.
-- Extraction and classification of IP addresses, domains, hashes, and Bitcoin wallet addresses.
-- Conversion of disparate records into structured JSON.
+## Validation and Data Quality
 
-## Validation
+The exercise documented 39 source records and reported 39 normalized records.
 
-The accompanying report documented checks for:
+Validation checks covered:
+- Required field presence
+- Timestamp formatting
+- Severity classification
+- Confidence value ranges
+- Indicator type classification
+- Sample record verification
 
-- Source and normalized record counts.
-- Required JSON fields.
-- Timestamp formatting.
-- Severity values.
-- Confidence value ranges.
-- Indicator type classification.
-- Bitcoin wallet address format.
+**Data quality consideration:** Default values and inferred timestamps must be distinguished from verified source information. Ambiguous or incorrectly classified indicators should be flagged for review rather than automatically accepted.
 
 ## Skills Demonstrated
 
-- Security data normalization
-- IOC extraction and classification
-- JSON data processing
-- Log and threat intelligence data handling
-- Data validation
-- Cyber Threat Intelligence processing
+- Cybersecurity Data Normalization
+- IOC Extraction
+- Log Analysis
+- JSON Data Processing
+- Threat Intelligence Processing
+- Data Validation
+- Security Event Standardization
 
-## Analytical Notes and Limitations
+## Learning Outcome
 
-The original training output includes fallback values and assumptions for certain missing or incomplete fields, including timestamps, severity, and confidence values.
+This activity strengthened my understanding of how security data from different sources can be standardized and prepared for further analysis.
 
-A standardized format does not automatically guarantee that the underlying data is accurate. Missing or ambiguous values should be verified against their original sources before being treated as confirmed intelligence.
+Consistent data structures and validation are important for effective threat intelligence correlation, incident investigation, and SIEM operations.
 
-The reported validation results reflect the checks documented in the training output and should not be interpreted as independent verification of every source value.
+---
 
-## Supporting Documentation
-
-The selected original Activity 2 report is preserved in the `reports/` folder.
-
-## Disclaimer
-
-This activity was completed as part of the AMA Cybersecurity Program using a simulated ransomware investigation scenario. It does not represent a live malware investigation or independently verified threat intelligence.
+*Educational lab exercise using simulated cybersecurity data. No live systems were targeted.*

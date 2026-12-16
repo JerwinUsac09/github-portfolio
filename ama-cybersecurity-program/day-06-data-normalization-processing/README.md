@@ -59,6 +59,11 @@ This activity strengthened my understanding of how security data from different 
 
 Consistent data structures and validation are important for effective threat intelligence correlation, incident investigation, and SIEM operations.
 
+## Supporting Evidence
+
+- [View MedLock Normalization Report (PDF)](evidence/MedLock-Normalization-Report.pdf)
+
+
 ---
 
 *Educational lab exercise using simulated cybersecurity data. No live systems were targeted.*
